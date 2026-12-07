@@ -19,6 +19,25 @@
     "network": "ABC",
     "statusStr": "Final"
   },
+  "next_game": {
+    "name": "USC Trojans at Ole Miss Rebels",
+    "shortName": "USC VS MISS",
+    "date": "Thu, Dec 31, 3:45 PM EST",
+    "rawDate": "2026-12-31T20:45Z",
+    "isCompleted": false,
+    "opponentId": "30",
+    "opponentName": "USC Trojans",
+    "opponentAbbrev": "USC",
+    "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+    "homeAway": "vs",
+    "outcome": "",
+    "score": "",
+    "network": "ESPN",
+    "statusStr": "12/31 - 3:45 PM EST",
+    "oleMissStanding": "5th in SEC",
+    "opponentStanding": "4th in Big Ten",
+    "opponentRecord": "9-3"
+  },
   "all_games": [
     {
       "name": "Louisville Cardinals at Ole Miss Rebels",
@@ -211,9 +230,50 @@
       "score": "41-17",
       "network": "ABC",
       "statusStr": "Final"
+    },
+    {
+      "name": "USC Trojans at Ole Miss Rebels",
+      "shortName": "USC VS MISS",
+      "date": "Thu, Dec 31, 3:45 PM EST",
+      "rawDate": "2026-12-31T20:45Z",
+      "isCompleted": false,
+      "opponentId": "30",
+      "opponentName": "USC Trojans",
+      "opponentAbbrev": "USC",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+      "homeAway": "vs",
+      "outcome": "",
+      "score": "",
+      "network": "ESPN",
+      "statusStr": "12/31 - 3:45 PM EST",
+      "oleMissStanding": "5th in SEC",
+      "opponentStanding": "4th in Big Ten",
+      "opponentRecord": "9-3"
     }
   ],
-  "schedule": [],
+  "schedule": [
+    {
+      "isCompleted": false,
+      "isHomeGame": true,
+      "opposingTeam": {
+        "name": "USC Trojans",
+        "abbrev": "USC",
+        "curatedRank": {
+          "current": 12
+        },
+        "images": {
+          "small": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png"
+        },
+        "record": "9-3",
+        "standing": "4th in Big Ten"
+      },
+      "date": "Thu, Dec 31, 3:45 PM EST",
+      "location": "Las Vegas, NV | ESPN",
+      "opponentRecord": "9-3",
+      "opponentStanding": "4th in Big Ten",
+      "oleMissStanding": "5th in SEC"
+    }
+  ],
   "images": {
     "default": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png"
   },

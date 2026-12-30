@@ -2,7 +2,7 @@
   "rank": 24,
   "season": 2026,
   "record": "8-4",
-  "standingSummary": "5th in SEC",
+  "standingSummary": "7th in SEC",
   "most_recent_game": {
     "name": "Mississippi State Bulldogs at Ole Miss Rebels",
     "shortName": "MSST @ MISS",
@@ -34,7 +34,7 @@
     "score": "",
     "network": "ESPN",
     "statusStr": "12/31 - 3:45 PM EST",
-    "oleMissStanding": "5th in SEC",
+    "oleMissStanding": "7th in SEC",
     "opponentStanding": "4th in Big Ten",
     "opponentRecord": "9-3"
   },
@@ -246,7 +246,7 @@
       "score": "",
       "network": "ESPN",
       "statusStr": "12/31 - 3:45 PM EST",
-      "oleMissStanding": "5th in SEC",
+      "oleMissStanding": "7th in SEC",
       "opponentStanding": "4th in Big Ten",
       "opponentRecord": "9-3"
     }
@@ -271,7 +271,7 @@
       "location": "Las Vegas, NV | ESPN",
       "opponentRecord": "9-3",
       "opponentStanding": "4th in Big Ten",
-      "oleMissStanding": "5th in SEC"
+      "oleMissStanding": "7th in SEC"
     }
   ],
   "images": {

@@ -2,41 +2,22 @@
   "rank": 24,
   "season": 2026,
   "record": "8-4",
-  "standingSummary": "7th in SEC",
+  "standingSummary": "6th in SEC",
   "most_recent_game": {
-    "name": "Mississippi State Bulldogs at Ole Miss Rebels",
-    "shortName": "MSST @ MISS",
-    "date": "Fri, Nov 27, 12:00 PM EST",
-    "rawDate": "2026-11-27T17:00Z",
-    "isCompleted": true,
-    "opponentId": "344",
-    "opponentName": "Mississippi State Bulldogs",
-    "opponentAbbrev": "MSST",
-    "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
-    "homeAway": "vs",
-    "outcome": "W",
-    "score": "41-17",
-    "network": "ABC",
-    "statusStr": "Final"
-  },
-  "next_game": {
     "name": "USC Trojans at Ole Miss Rebels",
     "shortName": "USC VS MISS",
     "date": "Thu, Dec 31, 3:45 PM EST",
     "rawDate": "2026-12-31T20:45Z",
-    "isCompleted": false,
+    "isCompleted": true,
     "opponentId": "30",
     "opponentName": "USC Trojans",
     "opponentAbbrev": "USC",
     "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
     "homeAway": "vs",
-    "outcome": "",
-    "score": "",
+    "outcome": "W",
+    "score": "35-24",
     "network": "ESPN",
-    "statusStr": "6:53 - 3rd",
-    "oleMissStanding": "7th in SEC",
-    "opponentStanding": "4th in Big Ten",
-    "opponentRecord": "9-3"
+    "statusStr": "Final"
   },
   "all_games": [
     {
@@ -236,44 +217,19 @@
       "shortName": "USC VS MISS",
       "date": "Thu, Dec 31, 3:45 PM EST",
       "rawDate": "2026-12-31T20:45Z",
-      "isCompleted": false,
+      "isCompleted": true,
       "opponentId": "30",
       "opponentName": "USC Trojans",
       "opponentAbbrev": "USC",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
       "homeAway": "vs",
-      "outcome": "",
-      "score": "",
+      "outcome": "W",
+      "score": "35-24",
       "network": "ESPN",
-      "statusStr": "6:53 - 3rd",
-      "oleMissStanding": "7th in SEC",
-      "opponentStanding": "4th in Big Ten",
-      "opponentRecord": "9-3"
+      "statusStr": "Final"
     }
   ],
-  "schedule": [
-    {
-      "isCompleted": false,
-      "isHomeGame": true,
-      "opposingTeam": {
-        "name": "USC Trojans",
-        "abbrev": "USC",
-        "curatedRank": {
-          "current": 12
-        },
-        "images": {
-          "small": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png"
-        },
-        "record": "9-3",
-        "standing": "4th in Big Ten"
-      },
-      "date": "Thu, Dec 31, 3:45 PM EST",
-      "location": "Las Vegas, NV | ESPN",
-      "opponentRecord": "9-3",
-      "opponentStanding": "4th in Big Ten",
-      "oleMissStanding": "7th in SEC"
-    }
-  ],
+  "schedule": [],
   "images": {
     "default": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png"
   },
